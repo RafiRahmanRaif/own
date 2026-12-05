@@ -8119,8 +8119,8 @@ __metadata:
   linkType: hard
 
 "ws@npm:^8.2.2":
-  version: 8.12.1
-  resolution: "ws@npm:8.12.1"
+  version: 8.23.1
+  resolution: "ws@npm:8.23.1"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ">=5.0.2"
@@ -8129,7 +8129,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: a876f870ceeaaf115138a47eacc6b2a2d750c95d770124ad2aad4d7b03d4413dae65e6325ac76df3c30930f6c8cb683c65b236f7068e497e5c70a5f8acd9e213
+  checksum: 89ff3142f48191cac76a3206070c596e7986fc1f17c6b3a86e857cdb2e9249b18038013e5cddff12a75e45a9cbed1cfa66ba020ae5664e06c000aaaaaddad1a4
   languageName: node
   linkType: hard
 
