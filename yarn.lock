@@ -7954,20 +7954,20 @@ __metadata:
   linkType: hard
 
 "websocket-driver@npm:>=0.5.1":
-  version: 0.7.4
-  resolution: "websocket-driver@npm:0.7.4"
+  version: 0.8.3
+  resolution: "websocket-driver@npm:0.8.3"
   dependencies:
     http-parser-js: "npm:>=0.5.1"
     safe-buffer: "npm:>=5.1.0"
-    websocket-extensions: "npm:>=0.1.1"
-  checksum: 63e6fbad49fa0835aa1a4fc2bfe64068c6e6b3f4ab7c81e7a5e062803a2bfabc75715a548c5babcbdad2577cd6f07c9fcb22b0f45c5fa6368ae0fb2e6b05cda5
+    websocket-extensions: "npm:>=0.2.0"
+  checksum: 152a6d005609610533089f177db754a8f4cbd1c2a055b89ce3aae15885aba08b8fb2ee4e77c6865eff1c4e7d2dcf8b40469ce6eaa73610700bccc6bad39a82cf
   languageName: node
   linkType: hard
 
-"websocket-extensions@npm:>=0.1.1":
-  version: 0.1.4
-  resolution: "websocket-extensions@npm:0.1.4"
-  checksum: 19457f99cd1521033a8f6fc1e23695ac1e310ff5615cf07eadeed4453e14c4ef36105ef7a1f55ff94caa76fd09c058e6543edfd2a26267a5a0ac523d6275c6b3
+"websocket-extensions@npm:>=0.2.0":
+  version: 0.3.0
+  resolution: "websocket-extensions@npm:0.3.0"
+  checksum: 67f14a577bf16a4c17e9cc5b878e352db629c8aeba85e63da74dd0d82bdddc4b64dedaab8c2eb099a0222f06c910ee923f7b9229229404b8cda18bc2ebf1eee0
   languageName: node
   linkType: hard
 
