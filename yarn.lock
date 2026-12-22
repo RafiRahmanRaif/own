@@ -7023,11 +7023,11 @@ __metadata:
   linkType: hard
 
 "semver@npm:2 || 3 || 4 || 5":
-  version: 5.7.1
-  resolution: "semver@npm:5.7.1"
+  version: 5.7.3
+  resolution: "semver@npm:5.7.3"
   bin:
-    semver: ./bin/semver
-  checksum: e1d12140b695aeb8917978d134ff3f8fee33489a5eaf6b217111ab0b14cbf45f36753d510db4dfbdc5a6f304e053ff1a4995c5498e9734ad9bf98182e4f39704
+    semver: bin/semver
+  checksum: cfc0ecda87f77a0c29e526aeb89713c35736974a53549098ca5ec889364621890f522904722fe9fbdccf4892cf49bd4d5834e4e926efefaa19bedcc552c08648
   languageName: node
   linkType: hard
 
